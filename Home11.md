@@ -1,9 +1,9 @@
 Welcome to the dev wiki!
-'''python
+```python
 
 print("test")
 
-'''
+```
 
 #h1 테스트
 
